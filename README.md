@@ -60,7 +60,7 @@
 
                 <article class="card">
 
-                    <img src="images/cards.jpg"
+                    <img src="https://www.google.com/imgres?q=handmade%20gifts&imgurl=https%3A%2F%2Flookaside.fbsbx.com%2Flookaside%2Fcrawler%2Fmedia%2F%3Fmedia_id%3D1875331210113953%26get_thumbnail%3D1&imgrefurl=https%3A%2F%2Fwww.facebook.com%2Fhandmadecardsideas%2Fvideos%2Fdiy-cute-birthday-gift-idea-birthday-gifts-handmade-handmadegifts-handmadewithlo%2F1875331210113953%2F&docid=4ha6QJ8sHJLa6M&tbnid=3P7zk7WDKsKxLM&vet=12ahUKEwjCorW0nt6YAxVdg-EIHbGrOIIQnPAOegQIOBAA..i&w=651&h=1156&hcb=2&ved=2ahUKEwjCorW0nt6YAxVdg-EIHbGrOIIQnPAOegQIOBAA"
                          alt="Handmade greeting cards">
 
                     <h3>Greeting Cards</h3>
